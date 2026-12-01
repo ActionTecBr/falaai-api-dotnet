@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | **string** | Usage log entry id | 
 **Endpoint** | **string** | Endpoint called | 
-**CreditsCost** | **int** | Credits consumed | 
+**CreditsCost** | **decimal** | Credits consumed | 
 **Status** | **string** | Result status | 
 **ErrorsCount** | **int** | Errors count | 
 **CreatedAt** | **string** | ISO 8601 timestamp | 

@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **KeyId** | **string** | API key id | 
 **KeyName** | **string** | API key name | 
-**TotalCredits** | **int** | Total credits consumed by the key | 
+**TotalCredits** | **decimal** | Total credits consumed by the key | 
 **RequestCount** | **int** | Number of requests | 
 **LastUsed** | **string** | ISO 8601 of last use (null if never) | [optional] 
 

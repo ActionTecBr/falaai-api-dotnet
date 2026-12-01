@@ -15,7 +15,7 @@ All URIs are relative to *https://api01-falaai.action.tec.br*
 
 Create webhook
 
-Creates a subscription for alert events (10 alerts). Payload delivered: WebhookPayload(event, data, timestamp) with HMAC FalaAI-Signature. To verify the origin, recompute HMAC-SHA256 of \"timestamp.body\" with your secret.
+Creates a subscription for alert events (10 alerts). Payload delivered: WebhookPayload(id, event, data, timestamp) with HMAC FalaAI-Signature. To verify the origin, recompute HMAC-SHA256 of \"timestamp.body\" with your secret. Each retry is signed again (new t). Use the payload id to deduplicate retries.
 
 ### Example
 ```csharp

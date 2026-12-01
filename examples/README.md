@@ -1,6 +1,6 @@
 # sdks/dotnet/examples - exemplos dotnet (canonicos)
 
-@version 1.5.0 | criado: 15/10/2026 22:20 | atualizado: 18/10/2026 00:21
+@version 1.5.0 | criado: 01/12/2026 01:33 | atualizado: 01/12/2026 01:33
 
 ## O que e
 Os 7 exemplos dotnet (.cs) - 4 endpoints + 3 variantes do WhatsApp - EXPORTADOS DA LANDING PAGE (fonte unica
@@ -31,20 +31,20 @@ _generate_dotnet_examples.mjs (prefixo _ = ferramenta, nao exemplo)
 ## Relatorio da ultima execucao
 | Data | Modo | Resultado |
 |------|------|-----------|
-| 18/10/2026 00:21 | exportacao | OK - 7 exemplos dotnet exportados da landing. |
+| 01/12/2026 01:33 | exportacao | OK - 7 exemplos dotnet exportados da landing. |
 
 | Arquivo | Endpoint | Status | Gerado em |
 |---------|----------|--------|-----------|
-| HealthExample.cs | GET  /v1/health | exportado (556 chars) | 18/10/2026 00:21 |
-| TranscribeExample.cs | POST /v1/audio/transcriptions | exportado (1208 chars) | 18/10/2026 00:21 |
-| DiagnoseExample.cs | POST /v1/analyze/diagnostic | exportado (4783 chars) | 18/10/2026 00:21 |
-| AuditExample.cs | POST /v1/analyze/riskAudit | exportado (3574 chars) | 18/10/2026 00:21 |
-| whatsapp_preview.cs | POST /v1/whatsapp/extractConversations | exportado (1331 chars) | 18/10/2026 00:21 |
-| whatsapp_periodo.cs | POST /v1/whatsapp/extractConversations | exportado (1356 chars) | 18/10/2026 00:21 |
-| whatsapp_janelas.cs | POST /v1/whatsapp/extractConversations | exportado (1449 chars) | 18/10/2026 00:21 |
+| HealthExample.cs | GET  /v1/health | exportado (556 chars) | 01/12/2026 01:33 |
+| TranscribeExample.cs | POST /v1/audio/transcriptions | exportado (1208 chars) | 01/12/2026 01:33 |
+| DiagnoseExample.cs | POST /v1/analyze/diagnostic | exportado (4783 chars) | 01/12/2026 01:33 |
+| AuditExample.cs | POST /v1/analyze/riskAudit | exportado (3574 chars) | 01/12/2026 01:33 |
+| whatsapp_preview.cs | POST /v1/whatsapp/extractConversations | exportado (1331 chars) | 01/12/2026 01:33 |
+| whatsapp_periodo.cs | POST /v1/whatsapp/extractConversations | exportado (1356 chars) | 01/12/2026 01:33 |
+| whatsapp_janelas.cs | POST /v1/whatsapp/extractConversations | exportado (1449 chars) | 01/12/2026 01:33 |
 
 ## Datas
-- Criacao:     15/10/2026 22:20
-- Atualizacao: 18/10/2026 00:21
+- Criacao:     01/12/2026 01:33
+- Atualizacao: 01/12/2026 01:33
 
 Gerado automaticamente por _generate_dotnet_examples.mjs - NAO edite a mao.

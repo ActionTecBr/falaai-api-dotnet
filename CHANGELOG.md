@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.21.273] - 2026-12-01
+
+### Changed
+
+- Regenerated from the FalaAI API OpenAPI contract 2.21.273 (13 routes).
+- Documentation aligned with the current contract (WhatsApp examples: preview, single window and multiple windows).
+
 ## [1.21.67] - 2026-10-18
 
 ### Changed

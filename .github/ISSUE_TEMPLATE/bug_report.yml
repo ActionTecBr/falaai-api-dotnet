@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: SDK version
-      placeholder: "1.21.67"
+      placeholder: "2.21.273"
     validations:
       required: true
   - type: dropdown
